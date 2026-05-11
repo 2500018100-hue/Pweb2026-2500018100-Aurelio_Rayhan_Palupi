@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      var nilai = prompt("Masukkan nilai angka (0 - 100) :");
+
+      if (nilai >= 0 && nilai <= 20) {
+        document.write("Nilai : E");
+      } else if (nilai >= 21 && nilai <= 39) {
+        document.write("Nilai : D");
+      } else if (nilai >= 40 && nilai <= 64) {
+        document.write("Nilai : C");
+      } else if (nilai >= 65 && nilai <= 79) {
+        document.write("Nilai : B");
+      } else if (nilai >= 80 && nilai <= 100) {
+        document.write("Nilai : A");
+      } else {
+        document.write("Nilai tidak valid");
+      }
+    </script>
+  </body>
+</html>
