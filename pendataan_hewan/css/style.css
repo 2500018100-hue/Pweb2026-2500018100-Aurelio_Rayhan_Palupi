@@ -1,0 +1,166 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Roboto:wght@400;500&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  background-color: #fdf6ec;
+  color: #333;
+}
+
+header {
+  background-color: #2e8b57;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-family: "Poppins", sans-serif;
+  font-size: 28px;
+}
+
+.info-user {
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+.link-logout {
+  color: #fff5e1;
+  font-weight: 500;
+}
+
+.container {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.btn-tambah {
+  display: inline-block;
+  background-color: #2e8b57;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+
+#cariHewan {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-family: "Roboto", sans-serif;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 10px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+}
+
+th {
+  background-color: #5c4033;
+  color: white;
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+}
+
+.aksi-edit {
+  color: #2e8b57;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.aksi-hapus {
+  color: #b22222;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+/* ==== Form (login, register, tambah, edit) ==== */
+.form-container {
+  max-width: 420px;
+  margin: 60px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.form-container h2 {
+  font-family: "Poppins", sans-serif;
+  color: #2e8b57;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.form-container label {
+  display: block;
+  margin-top: 12px;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.form-container input,
+.form-container select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-family: "Roboto", sans-serif;
+}
+
+.form-container button {
+  width: 100%;
+  margin-top: 20px;
+  background-color: #2e8b57;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.form-container button:hover {
+  background-color: #256d46;
+}
+
+.link-bawah {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.link-bawah a {
+  color: #2e8b57;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.pesan-error {
+  background: #fdecea;
+  color: #b22222;
+  padding: 8px;
+  border-radius: 5px;
+  font-size: 14px;
+  text-align: center;
+}

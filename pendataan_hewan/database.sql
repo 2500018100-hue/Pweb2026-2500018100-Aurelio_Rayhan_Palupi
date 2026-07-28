@@ -1,0 +1,18 @@
+CREATE DATABASE IF NOT EXISTS db_hewan;
+USE db_hewan;
+
+CREATE TABLE IF NOT EXISTS hewan (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nama_hewan VARCHAR(50) NOT NULL,
+    jenis VARCHAR(30) NOT NULL,
+    ras VARCHAR(50),
+    umur INT,
+    nama_pemilik VARCHAR(50) NOT NULL,
+    tanggal_input DATE DEFAULT (CURRENT_DATE)
+);
+
+CREATE TABLE IF NOT EXISTS users (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    username VARCHAR(50) NOT NULL UNIQUE,
+    password VARCHAR(255) NOT NULL
+);
